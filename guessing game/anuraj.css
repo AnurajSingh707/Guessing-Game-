@@ -1,0 +1,28 @@
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.anuraj-card {
+  background:rgb(237, 237, 121);
+  padding: 30px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 18px;
+  min-height: 25px;
+}
